@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Local/private research outputs
+reports/
+figures/
+outputs/
+exports/
+local-data/
+private-data/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.rds
+*.RData
+*.h5ad
+*.loom
+
+# Secrets and local configs
+.env
+.env.*
+*.key
+*.pem
+credentials*
+secrets*
+token*

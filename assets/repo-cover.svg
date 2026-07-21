@@ -1,0 +1,27 @@
+<svg width="1400" height="520" viewBox="0 0 1400 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="520" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="1400" height="520" fill="url(#grid)" opacity="0.55"/>
+  <rect x="82" y="70" width="1236" height="380" rx="30" fill="#FFFFFF" stroke="#D7E2EA" stroke-width="2"/>
+  <rect x="124" y="112" width="356" height="296" rx="22" fill="#0F766E"/>
+  <path d="M168 330C220 248 278 242 334 282C376 312 410 299 436 260" stroke="#CCFBF1" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="188" cy="177" r="34" fill="#CCFBF1"/>
+  <circle cx="289" cy="177" r="34" fill="#99F6E4"/>
+  <circle cx="390" cy="177" r="34" fill="#5EEAD4"/>
+  <text x="168" y="381" fill="#ECFEFF" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Three-lane research workbench</text>
+  <text x="534" y="165" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="800">Medical Research AI Navigator</text>
+  <text x="538" y="220" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="25">Statistics · Bioinformatics · Paper outputs</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">
+    <rect x="540" y="274" width="208" height="72" rx="18" fill="#E0F2FE" stroke="#7DD3FC"/>
+    <text x="578" y="319" fill="#075985">statistics-lane</text>
+    <rect x="780" y="274" width="190" height="72" rx="18" fill="#DCFCE7" stroke="#86EFAC"/>
+    <text x="824" y="319" fill="#166534">bioinfo-lane</text>
+    <rect x="1002" y="274" width="166" height="72" rx="18" fill="#FEF3C7" stroke="#FCD34D"/>
+    <text x="1045" y="319" fill="#92400E">paper-lane</text>
+  </g>
+  <text x="540" y="390" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="21">Privacy-aware, originality-safe, Chinese-friendly medical research planning for Codex skills.</text>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+    </pattern>
+  </defs>
+</svg>
