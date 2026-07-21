@@ -6,6 +6,7 @@ __pycache__/
 *.bak
 .DS_Store
 Thumbs.db
+assets/*-check-*.png
 
 # Local/private research outputs
 reports/
