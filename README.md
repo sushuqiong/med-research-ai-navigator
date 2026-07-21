@@ -18,9 +18,7 @@
 
 Medical researchers often do not need another giant tutorial dump. They need a way to turn a messy research idea into the next useful route: learn the right background, choose a statistical or bioinformatics workflow, and package the result into a thesis or manuscript.
 
-`med-research-ai-navigator` is a route-first skill for Chinese-speaking medical PhD workflows. It is built for clinical statistics, oncology bioinformatics, TCGA/GEO, single-cell analysis, AI-assisted research tools, reproducible planning, and paper writing.
-
-中文定位：这是一个面向医学博士科研场景的 AI 研究导航 skill。它不是资料搬运，也不是一键跑全流程脚本，而是帮助你把研究问题拆成统计、生信、论文产出三条可执行路线。
+`med-research-ai-navigator` is a route-first skill for medical PhD and biomedical research workflows. It is built for clinical statistics, oncology bioinformatics, TCGA/GEO, single-cell analysis, AI-assisted research tools, reproducible planning, and paper writing.
 
 ## Three-Lane Workbench
 
@@ -53,19 +51,19 @@ Install or copy the folder into your Codex skills directory:
 Then ask Codex:
 
 ```text
-把我的胃癌课题拆成 statistics-lane、bioinfo-lane、paper-lane 三条路线。
+Split my gastric cancer research idea into statistics-lane, bioinfo-lane, and paper-lane.
 ```
 
 ```text
-我有 TCGA 胃癌表达矩阵，帮我规划统计、生信和论文产出路线。
+I have a TCGA gastric cancer expression matrix. Plan the statistics, bioinformatics, and paper-output route.
 ```
 
 ```text
-我只想补临床统计基础，不要给我太多工具。
+I only want to strengthen the clinical statistics foundation. Do not overload me with tools.
 ```
 
 ```text
-我想把 Codex、MCP、Agent Skills 用在医学研究里，怎么组合？
+How should I combine Codex, MCP, and Agent Skills for medical research?
 ```
 
 ## What Makes It Different
@@ -97,4 +95,4 @@ The content is original workflow guidance. It may be inspired by general AI-tool
 
 ## Suggested Topics
 
-`medical-research` · `clinical-statistics` · `bioinformatics` · `ai-in-medicine` · `codex-skill` · `research-workflow` · `single-cell` · `tcga` · `scientific-writing` · `research-tools`
+`medical-research` | `clinical-statistics` | `bioinformatics` | `ai-in-medicine` | `codex-skill` | `research-workflow` | `single-cell` | `tcga` | `scientific-writing` | `research-tools`

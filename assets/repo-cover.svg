@@ -7,18 +7,20 @@
   <circle cx="188" cy="177" r="34" fill="#CCFBF1"/>
   <circle cx="289" cy="177" r="34" fill="#99F6E4"/>
   <circle cx="390" cy="177" r="34" fill="#5EEAD4"/>
-  <text x="168" y="381" fill="#ECFEFF" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Three-lane research workbench</text>
-  <text x="534" y="165" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="800">Medical Research AI Navigator</text>
-  <text x="538" y="220" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="25">Statistics · Bioinformatics · Paper outputs</text>
+  <text x="154" y="356" fill="#ECFEFF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Three-lane</text>
+  <text x="154" y="386" fill="#ECFEFF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">research workbench</text>
+  <text x="530" y="154" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800">Medical Research</text>
+  <text x="530" y="208" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800">AI Navigator</text>
+  <text x="534" y="250" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="24">Statistics | Bioinformatics | Paper outputs</text>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">
-    <rect x="540" y="274" width="208" height="72" rx="18" fill="#E0F2FE" stroke="#7DD3FC"/>
-    <text x="578" y="319" fill="#075985">statistics-lane</text>
-    <rect x="780" y="274" width="190" height="72" rx="18" fill="#DCFCE7" stroke="#86EFAC"/>
-    <text x="824" y="319" fill="#166534">bioinfo-lane</text>
-    <rect x="1002" y="274" width="166" height="72" rx="18" fill="#FEF3C7" stroke="#FCD34D"/>
-    <text x="1045" y="319" fill="#92400E">paper-lane</text>
+    <rect x="534" y="292" width="220" height="68" rx="17" fill="#E0F2FE" stroke="#7DD3FC"/>
+    <text x="576" y="335" fill="#075985">statistics</text>
+    <rect x="786" y="292" width="204" height="68" rx="17" fill="#DCFCE7" stroke="#86EFAC"/>
+    <text x="838" y="335" fill="#166534">bioinfo</text>
+    <rect x="1022" y="292" width="178" height="68" rx="17" fill="#FEF3C7" stroke="#FCD34D"/>
+    <text x="1082" y="335" fill="#92400E">paper</text>
   </g>
-  <text x="540" y="390" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="21">Privacy-aware, originality-safe, Chinese-friendly medical research planning for Codex skills.</text>
+  <text x="534" y="402" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="20">Privacy-aware and originality-safe planning for medical research workflows.</text>
   <defs>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
       <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#E2E8F0" stroke-width="1"/>

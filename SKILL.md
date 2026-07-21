@@ -1,6 +1,6 @@
 ---
 name: med-research-ai-navigator
-description: Personal medical research AI navigator for Chinese-speaking medical PhD workflows. Use when the user asks how to learn, plan, route, or combine statistics, bioinformatics, literature review, AI coding agents, MCP/tools, Agent Skills, figures, reproducibility, or paper/thesis outputs for medical research. Especially relevant for oncology, gastric cancer, TCGA/GEO, single-cell, bulk transcriptomics, clinical statistics, and AI-assisted research productivity.
+description: Personal medical research AI navigator for medical PhD and biomedical research workflows. Use when the user asks how to learn, plan, route, or combine statistics, bioinformatics, literature review, AI coding agents, MCP/tools, Agent Skills, figures, reproducibility, or paper/thesis outputs for medical research. Especially relevant for oncology, gastric cancer, TCGA/GEO, single-cell, bulk transcriptomics, clinical statistics, and AI-assisted research productivity.
 ---
 
 # Medical Research AI Navigator
@@ -74,9 +74,9 @@ For narrow questions, skip unnecessary sections and answer directly.
 
 ## Example Triggers
 
-- "我想做胃癌单细胞研究，先告诉我该学什么。"
-- "我有 TCGA 胃癌表达矩阵，帮我规划统计和生信路线。"
-- "我想把 Codex、MCP、Agent Skills 用到医学研究里，怎么组合？"
-- "我只想补临床统计基础，不要给我太多工具。"
-- "帮我把一个研究想法拆成文献、数据、分析、图和论文产出。"
-- "帮我把这个课题拆成 statistics-lane、bioinfo-lane、paper-lane 三条路线。"
+- "I want to study gastric cancer single-cell analysis. Tell me what to learn first."
+- "I have a TCGA gastric cancer expression matrix. Plan the statistics and bioinformatics route."
+- "How should I combine Codex, MCP, and Agent Skills for medical research?"
+- "I only want to strengthen clinical statistics. Do not overload me with tools."
+- "Break a research idea into literature, data, analysis, figures, and paper outputs."
+- "Split this project into statistics-lane, bioinfo-lane, and paper-lane."
