@@ -2,6 +2,12 @@
 
 Use this lane when the user asks about TCGA/GEO, bulk RNA-seq, microarray, single-cell, Mendelian randomization, immune microenvironment, enrichment, PPI, machine learning feature selection, or bioinformatics figures.
 
+## Data Intake Safeguards
+
+- Prefer public accession IDs, synthetic examples, or de-identified matrices for discussion.
+- Do not expose local file paths, private sample IDs, or unpublished cohort labels in public outputs.
+- Record whether the object is raw counts, normalized expression, scaled data, marker table, DEG table, or ranked gene list.
+
 ## First Response Pattern
 
 Return:
@@ -56,3 +62,4 @@ For single-cell gastric cancer:
 - Do not reuse hardcoded paths from someone else's scripts.
 - Keep raw data, scripts, figures, and reports in separate project folders.
 - For public figure generation, use simulated or public data unless the user confirms de-identification.
+- For GSEA/enrichment plots, report ranked list construction, gene set source/version, NES or effect direction, adjusted p-value threshold, and the meaning of dot size or color.

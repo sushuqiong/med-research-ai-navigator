@@ -20,6 +20,14 @@ Default method mapping:
 
 Always check missingness, duplicates, impossible values, units, date logic, imbalance, confounding, overfitting, and whether results are exploratory.
 
+Quality gates:
+
+- Confirm time zero, inclusion/exclusion criteria, and unit of analysis before modeling.
+- For regression, check event count, sparse categories, collinearity, and nonlinear effects when relevant.
+- For survival models, check censoring patterns and proportional hazards.
+- For prediction models, report calibration and validation, not only discrimination.
+- For causal language, require a design rationale and a confounding strategy before naming effects causal.
+
 ## Bioinformatics Route
 
 Start with data form:
@@ -37,6 +45,14 @@ Common oncology downstream lanes:
 - Immune microenvironment: immune cell scores, checkpoints, stromal/immune signatures, TME interpretation with caution.
 - Survival and clinical correlation: pre-specify cutpoints or use robust sensitivity checks.
 - External validation: GEO/ICGC/other cohort if available.
+
+Quality gates:
+
+- Record accession, download date, genome/build or platform annotation, and preprocessing status.
+- Keep raw counts, normalized matrices, metadata, scripts, and figures separated.
+- For enrichment, state gene universe/ranked list, method, database/version, and multiple-testing threshold.
+- For single-cell, report QC thresholds, integration choice, annotation evidence, and batch/sample structure.
+- For public demos, use public or simulated data unless de-identification has been confirmed.
 
 ## Gastric Cancer Defaults
 

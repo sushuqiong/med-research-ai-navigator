@@ -38,3 +38,5 @@ Preferred local pattern for medical research users:
 - For public datasets, still document source, version/date, filtering, and preprocessing.
 - For local hospital data, confirm de-identification before any AI-assisted analysis.
 - Keep AI-generated methods text tied to actual executed scripts and parameters.
+- Use browser or web-connected tools only for public information, software documentation, papers, and repository checks.
+- Keep private datasets in local analysis scripts and share only schemas, aggregate summaries, or synthetic examples with AI tools.

@@ -2,6 +2,13 @@
 
 Use this lane when the user asks about clinical statistics, epidemiology, cohort design, regression, survival analysis, diagnostic/prognostic modeling, sample size, missingness, or statistical reporting.
 
+## Data Intake Safeguards
+
+- Work from a data dictionary, schema, aggregate summary, or de-identified local file when possible.
+- Do not ask the user to paste row-level identifiable records.
+- If variables imply dates, hospital identifiers, addresses, phone numbers, or patient IDs, ask for safe recoding before analysis.
+- Keep a clear boundary between planning advice and clinical decision support.
+
 ## First Response Pattern
 
 Return:
@@ -33,6 +40,14 @@ Return:
 - Separate exploratory subgroup analysis from prespecified analysis.
 - For clinical models, include calibration when possible, not only AUC.
 - Mention software and package versions in methods when producing paper-ready text.
+
+## Statistical Quality Gates
+
+- Define time zero before survival or longitudinal analysis.
+- State inclusion/exclusion criteria before Table 1.
+- Choose covariates from clinical rationale, not only p-values.
+- Treat missing data as a design issue, not a final-step cleanup.
+- Label subgroup analyses as exploratory unless prespecified.
 
 ## Default Statistical Outputs
 

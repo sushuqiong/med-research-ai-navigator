@@ -2,6 +2,15 @@
 
 Use these templates when the user asks for a concrete artifact.
 
+## Privacy Preflight Template
+
+**Privacy route**
+- Data class: public / simulated / de-identified private / identifiable private / unknown.
+- Safe input to use now:
+- Data that must not be pasted or published:
+- Output destination: local only / manuscript / public repository / presentation.
+- De-identification or aggregation needed before the next step:
+
 ## Learning Plan Template
 
 **Goal**: [research goal]
@@ -44,6 +53,12 @@ Use these templates when the user asks for a concrete artifact.
 - Multiple testing:
 - Validation:
 
+**Minimum deliverable**
+- One table:
+- One figure:
+- One methods paragraph:
+- One sensitivity or validation check:
+
 ## Medical AI Tool Plan Template
 
 **Task**
@@ -85,3 +100,23 @@ Use these templates when the user asks for a concrete artifact.
 
 **Next writing artifact**
 - Methods paragraph, figure caption, opening report slide, or discussion paragraph.
+
+## Figure Panel Plan Template
+
+**Figure purpose**
+- Main claim:
+- Data source:
+- Privacy status:
+
+**Panels**
+- A:
+- B:
+- C:
+- D:
+
+**Reporting notes**
+- Statistical test/model:
+- Sample size:
+- Threshold:
+- Abbreviations:
+- Caption risk or overclaim to avoid:

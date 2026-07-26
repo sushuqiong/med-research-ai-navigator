@@ -2,6 +2,13 @@
 
 Use this lane when the user asks for opening reports, thesis structure, literature review, manuscript drafting, methods, figure captions, results wording, discussion, cover letters, or response to reviewers.
 
+## Privacy and Authorship Safeguards
+
+- Do not include local paths, private file names, patient identifiers, or institution-specific labels in manuscript-facing drafts.
+- Keep AI-assisted text tied to real analyses, figures, methods, and citations.
+- Avoid inventing citations, sample sizes, ethics approvals, software versions, or validation cohorts.
+- Prefer paragraph skeletons and claim-evidence maps before polished prose when evidence is incomplete.
+
 ## First Response Pattern
 
 Return:
@@ -42,6 +49,7 @@ For a paper-style output:
 - Use "associated with", "enriched in", "suggests", or "is consistent with" when appropriate.
 - Mention validation status clearly.
 - Do not inflate exploratory findings into clinical recommendations.
+- For AI-generated draft text, include placeholders for missing exact values instead of guessing.
 
 ## Figure Caption Template
 

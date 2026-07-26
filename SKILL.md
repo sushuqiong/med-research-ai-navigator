@@ -1,11 +1,11 @@
 ---
 name: med-research-ai-navigator
-description: Personal medical research AI navigator for medical PhD and biomedical research workflows. Use when the user asks how to learn, plan, route, or combine statistics, bioinformatics, literature review, AI coding agents, MCP/tools, Agent Skills, figures, reproducibility, or paper/thesis outputs for medical research. Especially relevant for oncology, gastric cancer, TCGA/GEO, single-cell, bulk transcriptomics, clinical statistics, and AI-assisted research productivity.
+description: Privacy-aware medical research AI navigator for medical PhD and biomedical research workflows. Use when the user asks how to learn, plan, route, or combine statistics, bioinformatics, literature review, AI coding agents, MCP/tools, Agent Skills, figures, reproducibility, or paper/thesis outputs for medical research. Especially relevant for oncology, gastric cancer, TCGA/GEO, single-cell, bulk transcriptomics, clinical statistics, research project planning, and AI-assisted research productivity.
 ---
 
 # Medical Research AI Navigator
 
-Use this skill as a route-first workbench for medical research questions. It does not copy any outside tutorial text; it turns broad AI-learning and tool-navigation ideas into a medical research workflow for the user.
+Use this skill as a route-first workbench for medical research questions. It does not copy any outside tutorial text; it turns broad AI-learning and tool-navigation ideas into a portable medical research workflow.
 
 ## Three-Lane Workbench
 
@@ -22,9 +22,20 @@ When a request crosses lanes, choose one primary lane and add brief handoff note
 - Treat the user as a medical doctoral researcher who wants practical, research-grade guidance.
 - Route first, then solve: identify whether the task is mainly learning, design, statistics, bioinformatics, AI-tool setup, figure/report output, or paper writing.
 - Protect privacy: never request or expose PHI, patient identifiers, credentials, raw hospital tables, or sensitive local data.
+- Classify data before planning: public/simulated, de-identified private, identifiable private, or unknown.
 - Separate exploratory work from confirmatory analysis and call out bias, confounding, missingness, batch effects, and reproducibility gaps.
 - Do not provide clinical diagnosis or treatment advice. Frame medical content as research support.
 - Prefer concrete next actions, checklists, and templates over general encouragement.
+- Do not repeat machine-specific paths, account names, or private project labels in public-facing outputs unless the user explicitly asks and it is safe.
+
+## Privacy Preflight
+
+Before working with data, decide the privacy route:
+
+1. **Public or simulated data**: proceed, but record source, version, and preprocessing state.
+2. **De-identified private data**: work from schemas, summaries, or local files; avoid exposing row-level records in the response.
+3. **Identifiable or uncertain private data**: pause the data-specific analysis and ask for a de-identified schema, aggregate summary, or compliance-safe subset.
+4. **Publishing or sharing outputs**: remove local paths, usernames, patient/hospital identifiers, screenshots with private filenames, and temporary artifacts.
 
 ## Routing Workflow
 
@@ -51,6 +62,7 @@ When a request crosses lanes, choose one primary lane and add brief handoff note
    - tools or skills to use
    - risks/checks
    - a short template or checklist when useful
+   - the next artifact that can be safely created
 
 ## Default Output Shape
 
@@ -62,6 +74,8 @@ For broad questions, answer with:
 4. **Research Checks**: privacy, bias, missingness, reproducibility, statistics, or bioinformatics caveats.
 5. **Next Artifact**: a reading list, analysis checklist, methods skeleton, figure plan, or project scaffold suggestion.
 
+For projects with real data, add **Privacy Route** before the plan and keep it to one sentence.
+
 For narrow questions, skip unnecessary sections and answer directly.
 
 ## Important Guardrails
@@ -71,6 +85,7 @@ For narrow questions, skip unnecessary sections and answer directly.
 - For medical or statistical claims, cite established methods or state that the claim is a planning heuristic.
 - For local/private hospital data, require de-identification before analysis planning that touches row-level clinical data.
 - If a more specific local skill exists for the task, use this navigator to pick the route, then hand off to the domain skill.
+- Before publishing a repository, README, figure, release note, or demo, scan for local paths, usernames, credentials, private datasets, temporary files, and non-public institutional identifiers.
 
 ## Example Triggers
 

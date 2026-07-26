@@ -16,6 +16,7 @@ Use this file when transforming public learning resources into user-specific wor
 - Use public datasets or de-identified summaries for examples.
 - Before working with local clinical data, confirm de-identification and output destination.
 - Avoid uploading private data to third-party services unless the user explicitly confirms compliance.
+- Remove machine-specific paths, private filenames, screenshots, and temporary outputs before publishing a repository or release.
 
 ## Research Integrity Rules
 
@@ -24,3 +25,10 @@ Use this file when transforming public learning resources into user-specific wor
 - Encourage validation and sensitivity analysis when conclusions matter.
 - Do not turn association, correlation, or AI-generated patterns into clinical causality claims.
 - For current software, regulations, or methods guidance, verify with current primary sources.
+
+## Public Release Hygiene
+
+- Scan for CJK or non-ASCII text only when the repository is intentionally English-only.
+- Confirm cover images render inside their canvas and do not depend on local fonts beyond common fallbacks.
+- Keep release tags aligned with the latest intended public commit.
+- Do not publish generated checking artifacts, caches, logs, or local data exports.

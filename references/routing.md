@@ -2,6 +2,15 @@
 
 Use this file to classify the user's request and choose the smallest useful route.
 
+## Privacy Preflight
+
+Before choosing a route, classify the data context:
+
+- **Public/simulated**: proceed and record source/version.
+- **De-identified private**: use schemas, summaries, and local analysis; avoid row-level examples in replies.
+- **Identifiable or uncertain private**: ask for de-identification or aggregate summaries before analysis.
+- **Public release**: remove local paths, usernames, private project labels, temporary artifacts, and institutional identifiers.
+
 ## Lane Table
 
 | Lane | Use when the user asks about | Default output |
@@ -22,6 +31,16 @@ When the user wants a "personal research workbench", split the answer into:
 - **paper-lane**: opening report, manuscript logic, methods text, captions, limitations.
 
 For mixed medical research projects, make one lane primary and treat the other two as supporting lanes. Example: a TCGA gastric cancer project is usually bioinfo-lane primary, statistics-lane for survival/clinical modeling, and paper-lane for methods/results packaging.
+
+## Minimum Safe Output
+
+For any nontrivial request, include:
+
+- Primary lane and supporting lanes.
+- Data privacy class.
+- Three to seven next actions.
+- One immediate artifact: analysis plan, variable map, figure panel list, methods skeleton, or reading queue.
+- One caution that limits overclaiming.
 
 ## Route Selection Rules
 

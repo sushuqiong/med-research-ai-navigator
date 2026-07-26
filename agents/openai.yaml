@@ -1,4 +1,4 @@
 interface:
   display_name: "Medical Research AI Navigator"
-  short_description: "Three-lane medical research planner"
-  default_prompt: "Split my medical research idea into statistics-lane, bioinfo-lane, and paper-lane with tools, checks, and next outputs."
+  short_description: "Privacy-aware three-lane medical research planner"
+  default_prompt: "Route my medical research idea into statistics-lane, bioinfo-lane, and paper-lane with privacy checks, tools, and next outputs."

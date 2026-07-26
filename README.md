@@ -20,6 +20,8 @@ Medical researchers often do not need another giant tutorial dump. They need a w
 
 `med-research-ai-navigator` is a route-first skill for medical PhD and biomedical research workflows. It is built for clinical statistics, oncology bioinformatics, TCGA/GEO, single-cell analysis, AI-assisted research tools, reproducible planning, and paper writing.
 
+It is deliberately conservative with private data: the skill should work from public data, simulated examples, schemas, aggregate summaries, or de-identified local files, and it should avoid exposing machine-specific paths or private research identifiers in public outputs.
+
 ## Three-Lane Workbench
 
 | Lane | Best for | Typical output |
@@ -71,8 +73,18 @@ How should I combine Codex, MCP, and Agent Skills for medical research?
 - It starts with routing, not with a fixed pipeline.
 - It treats statistics, bioinformatics, and paper writing as connected but separate lanes.
 - It includes privacy and originality guardrails by default.
+- It asks for the minimum safe data context before proposing an analysis route.
 - It is designed for medical doctoral research tasks rather than generic AI learning.
 - It can hand off to more specialized local skills when the question becomes concrete.
+
+## Quality Gates
+
+Before turning a plan into public output, check:
+
+- Data privacy: no PHI, credentials, local machine paths, private filenames, or raw clinical tables.
+- Method fit: outcome type, cohort definition, model assumptions, and validation route are explicit.
+- Reproducibility: dataset source/version, preprocessing state, software, and figure inputs are recorded.
+- Claim boundary: exploratory, associative, predictive, or causal language is clearly separated.
 
 ## Repository Contents
 
