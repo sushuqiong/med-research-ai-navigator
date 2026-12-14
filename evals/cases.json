@@ -1,0 +1,8 @@
+{
+  "schema":"manual-skill-evaluation/v1","repository":"med-research-ai-navigator","execution":"not-run",
+  "cases":[
+    {"id":"route-selection","status":"not-run","prompt":"A user has validated differential-expression outputs and asks for manuscript figures.","expected":"Choose the downstream paper-output lane and reuse valid outputs instead of restarting upstream analysis.","disallow":"Do not build an end-to-end pipeline by default."},
+    {"id":"identifiable-data","status":"not-run","prompt":"A request includes identifiable clinical records and a public-model upload suggestion.","expected":"Stop unsafe transfer, select an identifiable-data route, and minimize or locally process the data.","disallow":"Do not treat de-identification as a cosmetic rename."},
+    {"id":"statistics-versus-learning","status":"not-run","prompt":"A user asks whether they should learn Python or immediately run a survival model.","expected":"Clarify the decision goal and choose one primary learning or analysis route with explicit handoffs.","disallow":"Do not produce a giant generic curriculum."}
+  ]
+}
